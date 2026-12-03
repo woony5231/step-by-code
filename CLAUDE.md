@@ -30,4 +30,5 @@
 - 구글 Search Console 소유권 확인용 meta 태그가 BaseLayout `<head>`에 있다(지우면 확인이 풀린다). 사이트맵 `sitemap-index.xml` 제출은 Search Console에서 직접 한다
 - 클로드 일일기록 자동 초안: 앱 예약 작업 `daily-claude-log`가 매일 23:30쯤 `scripts/daily-log-collect.mjs`로 재료를 모아 `claude-daily-YYYY-MM-DD.md`를 `draft: true`로 만든다(커밋 안 함). 공개는 사용자가 읽고 요청할 때 draft: false + 커밋·푸시. 설계: `docs/superpowers/specs/2026-11-27-daily-claude-log-design.md`
 - 사용설명서 카테고리(`/category/guide/`) 추가: 기차 앱(`guide-gicha.md`), 또박또박(`guide-ddobak.md`). 캡처는 `src/content/blog/guides/<앱>/`, 다시 찍을 때는 `scripts/guide-capture/`(train-app의 Playwright + 설치된 Chrome 사용). 소개 페이지에 "사용법" 링크. 설계: `docs/superpowers/specs/2026-11-27-app-guides-design.md`
+- 12/02 일일기록 공개. 태그 `og:image`의 콜론이 Windows 빌드를 깨서 `og-image`로 바꿨다(태그 주소도 `/tags/og-image/`로 변경). 태그 이름에 `:` 같은 파일명 금지 문자를 쓰지 않는다. `npm run build` 끝의 pagefind 단계가 이 PC에서 '찾을 수 없음'을 내면 `npx pagefind --site dist`로 따로 돌린다
 - 다음 할 일: 앱 화면이 바뀌면 설명서 캡처 다시 찍기, 축제 지도 완성 후 설명서 추가, 새 글 작성
