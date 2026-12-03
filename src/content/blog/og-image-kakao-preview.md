@@ -3,7 +3,7 @@ title: "카톡으로 블로그 링크를 보내면 그림이 뜨게 만들기 (o
 description: "링크 미리보기에 뜨는 공유 썸네일을 Astro 블로그에 붙이고, 카카오 공유 디버거로 확인한 방법."
 pubDate: 2026-11-27T21:00:00+09:00
 category: "공부노트"
-tags: ["Astro", "og:image", "카카오톡", "SEO"]
+tags: ["Astro", "og-image", "카카오톡", "SEO"]
 draft: false
 ---
 
