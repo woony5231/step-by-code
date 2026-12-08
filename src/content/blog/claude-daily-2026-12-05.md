@@ -4,7 +4,7 @@ description: "토요일 아침 7시, 직접 다녀온 맛집 사진으로 만든
 pubDate: 2026-12-05T23:30:00+09:00
 category: "클로드 일일기록"
 tags: ["pajutalk"]
-draft: true
+draft: false
 ---
 
 직접 개발한 작업은 없고, 파주톡이 혼자 돌아간 가벼운 하루였다.

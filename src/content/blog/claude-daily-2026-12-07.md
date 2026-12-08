@@ -4,7 +4,7 @@ description: "새 저장소 runlink를 만들어 공공 강좌 신청 링크(신
 pubDate: 2026-12-07T23:30:00+09:00
 category: "클로드 일일기록"
 tags: ["runlink", "pajutalk"]
-draft: true
+draft: false
 ---
 
 인스타 게시물에 나온 곳의 공식 링크를 한곳에 모아 두는 새 프로젝트 runlink를 시작한 하루였다.
